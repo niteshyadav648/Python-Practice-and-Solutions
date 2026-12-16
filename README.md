@@ -26,8 +26,8 @@ Python-Practice-and-Solutions/
 
 | ID | Problem Name | Difficulty | Concepts |
 |---|---|---|---|
-001	Number Analyzer	Easy	map, filter, lambda, def, max, min, sum
-002	Student Result System	Medium	zip, filter, map, lambda, def, kwargs
+|001|Number Analyzer|	Easy|	map, filter, lambda, def, max, min, sum|
+|002|Student Result System|	Medium|	zip, filter, map, lambda, def, kwargs|
 
 ## Progress
 
