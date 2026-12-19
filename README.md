@@ -29,17 +29,18 @@ Python-Practice-and-Solutions/
 |001|Number Analyzer|	Easy|	map, filter, lambda, def, max, min, sum|
 |002|Student Result System|	Medium|	zip, filter, map, lambda, def, kwargs|
 |003|Employee Salary Management|Medium| zip(), filter(), map(), sorted() ,*args, Functions|
+|004|Sales Data Analysis using Python & NumPy|Medium|Numpy|
 
 ## Progress
 
-- **Total Problems:** 3
+- **Total Problems:** 4
 - **Easy:** 1
-- **Medium:** 2
+- **Medium:** 3
 - **Hard:** 0
 
 ## Concepts Practiced
 
-map, filter, lambda, def, max, min, sum ,zip,  def, kwargs, sorted() ,*args, Functions
+map, filter, lambda, def, max, min, sum ,zip,  def, kwargs, sorted() ,*args, Functions,Numpy
 
 ## How to Use
 
