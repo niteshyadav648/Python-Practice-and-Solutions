@@ -30,12 +30,13 @@ Python-Practice-and-Solutions/
 |002|Student Result System|	Medium|	zip, filter, map, lambda, def, kwargs|
 |003|Employee Salary Management|Medium| zip(), filter(), map(), sorted() ,*args, Functions|
 |004|Sales Data Analysis using Python & NumPy|Medium|Numpy|
+|005|Pandas Fundamentals|Medium|Pandas|
 
 ## Progress
 
-- **Total Problems:** 4
+- **Total Problems:** 5
 - **Easy:** 1
-- **Medium:** 3
+- **Medium:** 4
 - **Hard:** 0
 
 ## Concepts Practiced
