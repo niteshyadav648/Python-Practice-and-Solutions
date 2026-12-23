@@ -31,12 +31,13 @@ Python-Practice-and-Solutions/
 |003|Employee Salary Management|Medium| zip(), filter(), map(), sorted() ,*args, Functions|
 |004|Sales Data Analysis using Python & NumPy|Medium|Numpy|
 |005|Pandas Fundamentals|Medium|Pandas|
+|006|Data Selection & Cleaning|InterMediate|Filtering, Sorting, Duplicates, Type Conversion, loc, iloc|
 
 ## Progress
 
-- **Total Problems:** 5
+- **Total Problems:** 6
 - **Easy:** 1
-- **Medium:** 4
+- **Medium:** 5
 - **Hard:** 0
 
 ## Concepts Practiced
